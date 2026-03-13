@@ -1,6 +1,5 @@
 import { useState } from "react";
-import "./index.css";
-
+import "./App.css";
 export const App = () => {
 	const [students] = useState([
 		{ id: 1, name: "Аманбек", grades: [4, 5, 3], absent: 1 },
